@@ -1,0 +1,71 @@
+('D:\\Tiếng anh đi '
+ 'bạn\\Phanmem\\english-practice\\build\\english_practice\\EnglishPractice.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'D:\\Tiếng anh đi '
+   'bạn\\Phanmem\\english-practice\\build\\english_practice\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'D:\\Tiếng anh đi '
+   'bạn\\Phanmem\\english-practice\\build\\english_practice\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'D:\\Tiếng anh đi '
+   'bạn\\Phanmem\\english-practice\\build\\english_practice\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'D:\\Tiếng anh đi '
+   'bạn\\Phanmem\\english-practice\\build\\english_practice\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'D:\\Tiếng anh đi '
+   'bạn\\Phanmem\\english-practice\\build\\english_practice\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'D:\\Tiếng anh đi '
+   'bạn\\Phanmem\\english-practice\\build\\english_practice\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'D:\\Tiếng anh đi '
+   'bạn\\Phanmem\\english-practice\\.venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'D:\\Tiếng anh đi '
+   'bạn\\Phanmem\\english-practice\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   'D:\\Tiếng anh đi '
+   'bạn\\Phanmem\\english-practice\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('pyi_rth_setuptools',
+   'D:\\Tiếng anh đi '
+   'bạn\\Phanmem\\english-practice\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_setuptools.py',
+   'PYSOURCE'),
+  ('pyi_rth_multiprocessing',
+   'D:\\Tiếng anh đi '
+   'bạn\\Phanmem\\english-practice\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
+   'PYSOURCE'),
+  ('pyi_rth__tkinter',
+   'D:\\Tiếng anh đi '
+   'bạn\\Phanmem\\english-practice\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth__tkinter.py',
+   'PYSOURCE'),
+  ('gui',
+   'D:\\Tiếng anh đi bạn\\Phanmem\\english-practice\\gui.py',
+   'PYSOURCE')],
+ 'python313.dll',
+ True,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)

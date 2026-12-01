@@ -1,0 +1,390 @@
+{
+  "lang": "en",
+  "exercises": [
+    {
+      "type": "flashcard",
+      "title": "Chủ đề 01 - Bộ thẻ 1 (Từ 1-7)",
+      "cards": [
+        {"front": "background", "pronunciation": "/ˈbækɡraʊnd/", "meaning": "hoàn cảnh, nền tảng"},
+        {"front": "experience", "pronunciation": "/ɪkˈspɪəriəns/", "meaning": "kinh nghiệm"},
+        {"front": "skill", "pronunciation": "/skɪl/", "meaning": "kỹ năng"},
+        {"front": "strength", "pronunciation": "/streŋθ/", "meaning": "điểm mạnh"},
+        {"front": "weakness", "pronunciation": "/ˈwiːknəs/", "meaning": "điểm yếu"},
+        {"front": "goal", "pronunciation": "/ɡəʊl/", "meaning": "mục tiêu"},
+        {"front": "dream", "pronunciation": "/driːm/", "meaning": "ước mơ"}
+      ]
+    },
+    {
+      "type": "flashcard",
+      "title": "Chủ đề 01 - Bộ thẻ 2 (Từ 8-14)",
+      "cards": [
+        {"front": "ambition", "pronunciation": "/æmˈbɪʃn/", "meaning": "tham vọng, hoài bão"},
+        {"front": "interest", "pronunciation": "/ˈɪntrəst/", "meaning": "sự quan tâm, sở thích"},
+        {"front": "preference", "pronunciation": "/ˈprefrəns/", "meaning": "sự yêu thích, lựa chọn ưu tiên"},
+        {"front": "personality", "pronunciation": "/ˌpɜːsəˈnæləti/", "meaning": "tính cách"},
+        {"front": "attitude", "pronunciation": "/ˈætɪtjuːd/", "meaning": "thái độ"},
+        {"front": "ability", "pronunciation": "/əˈbɪləti/", "meaning": "khả năng"},
+        {"front": "confidence", "pronunciation": "/ˈkɒnfɪdəns/", "meaning": "sự tự tin"}
+      ]
+    },
+    {
+      "type": "flashcard",
+      "title": "Chủ đề 01 - Bộ thẻ 3 (Từ 15-20)",
+      "cards": [
+        {"front": "progress", "pronunciation": "/ˈprəʊɡres/", "meaning": "sự tiến bộ"},
+        {"front": "challenge", "pronunciation": "/ˈtʃælɪndʒ/", "meaning": "thử thách"},
+        {"front": "opportunity", "pronunciation": "/ˌɒpəˈtjuːnəti/", "meaning": "cơ hội"},
+        {"front": "choice", "pronunciation": "/tʃɔɪs/", "meaning": "sự lựa chọn"},
+        {"front": "decision", "pronunciation": "/dɪˈsɪʒn/", "meaning": "quyết định"},
+        {"front": "achievement", "pronunciation": "/əˈtʃiːvmənt/", "meaning": "thành tựu"}
+      ]
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "background",
+      "vietnamese_meaning": "hoàn cảnh, nền tảng"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "experience",
+      "vietnamese_meaning": "kinh nghiệm"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "skill",
+      "vietnamese_meaning": "kỹ năng"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "strength",
+      "vietnamese_meaning": "điểm mạnh"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "weakness",
+      "vietnamese_meaning": "điểm yếu"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "goal",
+      "vietnamese_meaning": "mục tiêu"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "dream",
+      "vietnamese_meaning": "ước mơ"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "ambition",
+      "vietnamese_meaning": "tham vọng, hoài bão"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "interest",
+      "vietnamese_meaning": "sự quan tâm, sở thích"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "preference",
+      "vietnamese_meaning": "sự yêu thích, lựa chọn ưu tiên"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "personality",
+      "vietnamese_meaning": "tính cách"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "attitude",
+      "vietnamese_meaning": "thái độ"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "ability",
+      "vietnamese_meaning": "khả năng"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "confidence",
+      "vietnamese_meaning": "sự tự tin"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "progress",
+      "vietnamese_meaning": "sự tiến bộ"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "challenge",
+      "vietnamese_meaning": "thử thách"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "opportunity",
+      "vietnamese_meaning": "cơ hội"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "choice",
+      "vietnamese_meaning": "sự lựa chọn"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "decision",
+      "vietnamese_meaning": "quyết định"
+    },
+    {
+      "type": "vocabulary_practice",
+      "vocabulary_word": "achievement",
+      "vietnamese_meaning": "thành tựu"
+    },
+    {
+      "type": "matching",
+      "instruction": "Nối từ với nghĩa đúng (Bộ 1)",
+      "pairs": [
+        {"left": "background", "right": "hoàn cảnh, nền tảng"},
+        {"left": "experience", "right": "kinh nghiệm"},
+        {"left": "skill", "right": "kỹ năng"},
+        {"left": "strength", "right": "điểm mạnh"},
+        {"left": "weakness", "right": "điểm yếu"}
+      ]
+    },
+    {
+      "type": "matching",
+      "instruction": "Nối từ với nghĩa đúng (Bộ 2)",
+      "pairs": [
+        {"left": "goal", "right": "mục tiêu"},
+        {"left": "dream", "right": "ước mơ"},
+        {"left": "ambition", "right": "tham vọng, hoài bão"},
+        {"left": "interest", "right": "sự quan tâm, sở thích"},
+        {"left": "preference", "right": "sự yêu thích, lựa chọn ưu tiên"}
+      ]
+    },
+    {
+      "type": "matching",
+      "instruction": "Nối từ với nghĩa đúng (Bộ 3)",
+      "pairs": [
+        {"left": "personality", "right": "tính cách"},
+        {"left": "attitude", "right": "thái độ"},
+        {"left": "ability", "right": "khả năng"},
+        {"left": "confidence", "right": "sự tự tin"},
+        {"left": "progress", "right": "sự tiến bộ"}
+      ]
+    },
+    {
+      "type": "matching",
+      "instruction": "Nối từ với nghĩa đúng (Bộ 4)",
+      "pairs": [
+        {"left": "challenge", "right": "thử thách"},
+        {"left": "opportunity", "right": "cơ hội"},
+        {"left": "choice", "right": "sự lựa chọn"},
+        {"left": "decision", "right": "quyết định"},
+        {"left": "achievement", "right": "thành tựu"}
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "question": "I [blank] interested in game development.",
+      "options": ["am", "is", "are", "be"],
+      "correct_answer": 0,
+      "explanation": "Chủ ngữ I luôn đi với am (tuần 1: be/do)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "She [blank] English every day.",
+      "options": ["study", "studies", "studying", "studied"],
+      "correct_answer": 1,
+      "explanation": "Present Simple với chủ ngữ ngôi 3 số ít: study → studies (tuần 2)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "They [blank] a new project right now.",
+      "options": ["work", "works", "are working", "worked"],
+      "correct_answer": 2,
+      "explanation": "Present Continuous diễn tả việc đang diễn ra: are + V-ing (tuần 2)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "I [blank] a tutorial yesterday.",
+      "options": ["watch", "watches", "watched", "watching"],
+      "correct_answer": 2,
+      "explanation": "Past Simple với việc đã kết thúc trong quá khứ: watch → watched (tuần 3)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "My main goal is to [blank] a Unity developer.",
+      "options": ["become", "becomes", "became", "becoming"],
+      "correct_answer": 0,
+      "explanation": "Mẫu câu My main goal is to + V nguyên mẫu (tuần 10: to + V)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "I [blank] some new words recently.",
+      "options": ["learn", "learned", "have learned", "learning"],
+      "correct_answer": 2,
+      "explanation": "Present Perfect với recently: have + V3 (tuần 5)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why [blank] you tired?",
+      "options": ["do", "does", "are", "is"],
+      "correct_answer": 2,
+      "explanation": "Với be, đảo be lên trước chủ ngữ: Why are you...? (tuần 6)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "She has [blank] great opportunity to learn.",
+      "options": ["a", "an", "the", "no article"],
+      "correct_answer": 0,
+      "explanation": "Danh từ đếm được số ít chưa xác định: a + great opportunity (tuần 7)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "I am interested [blank] game development.",
+      "options": ["in", "on", "at", "for"],
+      "correct_answer": 0,
+      "explanation": "Cụm cố định: be interested IN something (tuần 8)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The change was [blank].",
+      "options": ["significance", "significant", "significantly", "signify"],
+      "correct_answer": 1,
+      "explanation": "Sau be cần tính từ: significant (tuần 9: dạng từ)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "I avoid [blank] the same mistake.",
+      "options": ["make", "making", "made", "to make"],
+      "correct_answer": 1,
+      "explanation": "Avoid + V-ing (tuần 10: gerund)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You [blank] practise daily to improve.",
+      "options": ["should", "shoulds", "shoulding", "should to"],
+      "correct_answer": 0,
+      "explanation": "Sau modal verb dùng V nguyên mẫu: should + V (tuần 11)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "This method is [blank] than the old one.",
+      "options": ["easy", "easier", "easiest", "more easy"],
+      "correct_answer": 1,
+      "explanation": "So sánh hơn với tính từ ngắn: easy → easier (tuần 11)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "If I [blank] every day, I will improve.",
+      "options": ["practise", "practised", "practising", "will practise"],
+      "correct_answer": 0,
+      "explanation": "Điều kiện loại 1: If + Present Simple, will + V (tuần 11)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The task was delayed [blank] it was difficult.",
+      "options": ["because", "although", "so", "but"],
+      "correct_answer": 0,
+      "explanation": "Because nêu nguyên nhân (tuần 12: liên từ)."
+    },
+    {
+      "type": "fill_in_the_blank",
+      "display_text": "[blank]",
+      "full_text_to_speak": "I am interested in game development.",
+      "correct_word": "I am interested in game development."
+    },
+    {
+      "type": "fill_in_the_blank",
+      "display_text": "[blank]",
+      "full_text_to_speak": "I want to improve my English.",
+      "correct_word": "I want to improve my English."
+    },
+    {
+      "type": "fill_in_the_blank",
+      "display_text": "[blank]",
+      "full_text_to_speak": "My main goal is to become a Unity developer.",
+      "correct_word": "My main goal is to become a Unity developer."
+    },
+    {
+      "type": "fill_in_the_blank",
+      "display_text": "[blank]",
+      "full_text_to_speak": "She has a positive attitude.",
+      "correct_word": "She has a positive attitude."
+    },
+    {
+      "type": "fill_in_the_blank",
+      "display_text": "[blank]",
+      "full_text_to_speak": "He wants to build confidence.",
+      "correct_word": "He wants to build confidence."
+    },
+    {
+      "type": "fill_in_the_blank",
+      "display_text": "[blank]",
+      "full_text_to_speak": "They make steady progress.",
+      "correct_word": "They make steady progress."
+    },
+    {
+      "type": "fill_in_the_blank",
+      "display_text": "[blank]",
+      "full_text_to_speak": "We should face a new challenge.",
+      "correct_word": "We should face a new challenge."
+    },
+    {
+      "type": "fill_in_the_blank",
+      "display_text": "[blank]",
+      "full_text_to_speak": "I have a strong interest in music.",
+      "correct_word": "I have a strong interest in music."
+    },
+    {
+      "type": "fill_in_the_blank",
+      "display_text": "[blank]",
+      "full_text_to_speak": "She is proud of her achievements.",
+      "correct_word": "She is proud of her achievements."
+    },
+    {
+      "type": "fill_in_the_blank",
+      "display_text": "[blank]",
+      "full_text_to_speak": "I usually study English after dinner.",
+      "correct_word": "I usually study English after dinner."
+    },
+    {
+      "type": "fill_in_the_blank",
+      "display_text": "[blank]",
+      "full_text_to_speak": "It takes me 20 minutes to get to work.",
+      "correct_word": "It takes me 20 minutes to get to work."
+    },
+    {
+      "type": "fill_in_the_blank",
+      "display_text": "[blank]",
+      "full_text_to_speak": "The task was delayed because it was difficult.",
+      "correct_word": "The task was delayed because it was difficult."
+    },
+    {
+      "type": "listening_comprehension",
+      "conversation_text": "Hello, my name is Minh. I am 22 years old and I live in Hanoi. I have a strong interest in game development, and my main goal is to become a Unity developer. Every day, I study English for two hours because I want to improve my communication skills. I also work on small projects to gain practical experience. Sometimes I face challenges, but I believe in myself and keep making progress. My dream is to work for a big game company in the future.",
+      "questions": [
+        {
+          "question": "What is Minh's main goal?",
+          "options": ["become a teacher", "become a Unity developer", "become a doctor", "become a driver"],
+          "correct_answer": 1
+        },
+        {
+          "question": "How long does Minh study English every day?",
+          "options": ["one hour", "two hours", "three hours", "four hours"],
+          "correct_answer": 1
+        },
+        {
+          "question": "Why does Minh study English?",
+          "options": ["to pass an exam", "to move abroad", "to improve communication skills", "to teach children"],
+          "correct_answer": 2
+        },
+        {
+          "question": "What does Minh do to gain practical experience?",
+          "options": ["work on small projects", "read many books", "watch TV", "travel a lot"],
+          "correct_answer": 0
+        }
+      ]
+    }
+  ]
+}
